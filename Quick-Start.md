@@ -32,4 +32,4 @@ To query the above model, paste the following on your web browser:
 `http://localhost:1111/?preprocess=true&model=sample/myFirstModel.p&text=this+is+the+worst+possible+movie+you+suck`
 
 ## Congratulations!
-You have now successfully trained a toy CNN. Visit the User Guide to learn how to train your own datasets.
+You have now successfully trained a toy CNN. Visit the [User Guide](https://github.com/flipkart-incubator/optimus/wiki/User-Guide) to learn how to train your own datasets.
