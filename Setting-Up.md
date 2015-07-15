@@ -30,8 +30,7 @@ All our examples use Google [Word2Vec](https://code.google.com/p/word2vec/) trai
 
 ## Step 4: That's it!
 
-If all the above worked perfectly, you should have no trouble in training your first classifier. You can now go to Quick Start and run the examples there, or to the complete User Guide.
+If all the above worked perfectly, you should have no trouble in training your first classifier. You can now go to [Quick Start](https://github.com/flipkart-incubator/optimus/wiki/Quick-Start) and run the examples there.
 
 Also, you can run test cases to verify your installation. Tests are in test directory and require py.test to run. Warning: they take a long time to run (Around 20 mins on i5 CPU)
-
 
