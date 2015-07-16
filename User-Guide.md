@@ -1,1 +1,1 @@
-Optimus User guide
+[Here]() is a blog post I wrote on how to use Optimus.
