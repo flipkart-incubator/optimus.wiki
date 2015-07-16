@@ -1,1 +1,1 @@
-[Here]() is a blog post I wrote on how to use Optimus.
+[Here](http://deepthought.ghost.io/train-an-optimum-text-classifier-using-optimus/) is a blog post I wrote on how to use Optimus.
