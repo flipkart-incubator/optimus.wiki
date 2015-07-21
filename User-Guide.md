@@ -1,1 +1,1 @@
-[Here](http://deepthought.ghost.io/train-an-optimum-text-classifier-using-optimus/) is a blog post I wrote on how to use Optimus.
+[Here](https://devashishshankar.wordpress.com/2015/07/21/train-an-optimum-text-classifier-using-optimus/) is a blog post I wrote on how to use Optimus.
