@@ -6,7 +6,7 @@ First ensure, you have all the dependencies installed, and word vectors download
 
 To train a toy model on a sample dataset run:
 
-`python train.py sample/configs/SampleStaticConfig.json sample/datasets/sst_small_sample.csv  sample/myFirstModel.p true`
+`python train.py sample/configs/sampleStaticConfig.json sample/datasets/sst_small_sample.csv  sample/myFirstModel.p true`
 
 If this doesn't work, please go the [Setting Up page](https://github.com/flipkart-incubator/optimus/wiki/Setting-Up), to ensure you have the dependencies installed. Also run the test cases in the test directory. We've placed the configs that worked best for us on a variety of tasks in the directory sample/configs. Feel free to experiment with them. 
 
