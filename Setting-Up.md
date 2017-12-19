@@ -10,6 +10,7 @@ On Ubuntu/Debian the following should work:
 I recommend using virtualenv for below:
 
 `pip install -U numpy scipy scikit-learn`
+
 `pip install theano`
 
 ## Step 2: Install additional dependencies
